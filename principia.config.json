@@ -11,7 +11,7 @@
   "landing": {
     "enabled": true,
     "default": true,
-    "layout": "minimal",
+    "layout": "cinematic",
     "hero": {
       "title": "Discover. Read. Experiment.",
       "description": "Testing the published Principia generator.",
