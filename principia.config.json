@@ -1,0 +1,32 @@
+{
+  "$schema": "./.principia/schemas/v0.23.3/principia.schema.json",
+  "title": "Principia CLI Test",
+  "description": "A public integration test for Create Principia 0.20.0.",
+  "appearance": {
+    "theme": "principia"
+  },
+  "playground": {
+    "manifest": ".principia/playground.json"
+  },
+  "ref": "main",
+  "landing": {
+    "enabled": true,
+    "default": true,
+    "layout": "minimal",
+    "hero": {
+      "title": "Discover. Read. Experiment.",
+      "description": "Testing the latest Principia generator.",
+      "install": "npm install @blcklab/rgbkun"
+    },
+    "actions": [
+      {
+        "label": "Documentation",
+        "target": "docs"
+      },
+      {
+        "label": "Try Playground",
+        "target": "playground"
+      }
+    ]
+  }
+}

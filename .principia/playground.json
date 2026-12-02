@@ -1,0 +1,28 @@
+{
+  "$schema": "./schemas/v0.22/playground.schema.json",
+  "title": "RGBKun Playground",
+  "description": "Interactive examples for RGBKun.",
+  "defaultPlugin": "rgbkun",
+  "plugins": [
+    {
+      "id": "rgbkun",
+      "label": "RGBKun",
+      "description": "A public integration test for Create Principia 0.20.0.",
+      "adapter": "dom",
+      "asset": {
+        "provider": "jsdelivr-npm",
+        "package": "@blcklab/rgbkun",
+        "version": "1.0.0",
+        "path": "dist/index.js"
+      },
+      "examplesRoot": ".principia/playground/rgbkun/examples",
+      "defaultExample": "starter",
+      "examples": [
+        {
+          "id": "starter",
+          "label": "Starter"
+        }
+      ]
+    }
+  ]
+}
