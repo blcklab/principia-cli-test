@@ -1,20 +1,20 @@
 {
   "$schema": "./schemas/v0.22/playground.schema.json",
-  "title": "Principia CLI Acceptance Playground",
-  "description": "Interactive examples for Principia CLI Acceptance.",
-  "defaultPlugin": "acceptance",
+  "title": "RGBKun Playground",
+  "description": "Interactive examples for RGBKun.",
+  "defaultPlugin": "rgbkun",
   "plugins": [
     {
-      "id": "acceptance",
-      "label": "Principia CLI Acceptance",
-      "adapter": "css",
+      "id": "rgbkun",
+      "label": "RGBKun",
+      "adapter": "dom",
       "asset": {
         "provider": "jsdelivr-npm",
-        "package": "normalize.css",
-        "version": "8.0.1",
-        "path": "normalize.css"
+        "package": "@blcklab/rgbkun",
+        "version": "1.0.0",
+        "path": "dist/index.js"
       },
-      "examplesRoot": ".principia/playground/acceptance/examples",
+      "examplesRoot": ".principia/playground/rgbkun/examples",
       "defaultExample": "starter",
       "examples": [
         {
