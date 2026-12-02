@@ -1,0 +1,11 @@
+{
+  "$schema": "./.principia/schemas/v0.22/principia.schema.json",
+  "title": "Principia CLI Acceptance",
+  "appearance": {
+    "theme": "principia"
+  },
+  "playground": {
+    "manifest": ".principia/playground.json"
+  },
+  "ref": "main"
+}

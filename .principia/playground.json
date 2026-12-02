@@ -1,0 +1,27 @@
+{
+  "$schema": "./schemas/v0.22/playground.schema.json",
+  "title": "Principia CLI Acceptance Playground",
+  "description": "Interactive examples for Principia CLI Acceptance.",
+  "defaultPlugin": "acceptance",
+  "plugins": [
+    {
+      "id": "acceptance",
+      "label": "Principia CLI Acceptance",
+      "adapter": "css",
+      "asset": {
+        "provider": "jsdelivr-npm",
+        "package": "normalize.css",
+        "version": "8.0.1",
+        "path": "normalize.css"
+      },
+      "examplesRoot": ".principia/playground/acceptance/examples",
+      "defaultExample": "starter",
+      "examples": [
+        {
+          "id": "starter",
+          "label": "Starter"
+        }
+      ]
+    }
+  ]
+}
