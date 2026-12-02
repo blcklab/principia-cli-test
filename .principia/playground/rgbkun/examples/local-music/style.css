@@ -1,0 +1,5 @@
+body { margin: 0; padding: 24px; font: 15px system-ui, sans-serif; background: #151518; color: #eee; }
+.audio-demo { max-width: 520px; margin: auto; display: grid; gap: 14px; }
+.audio-demo h1, .audio-demo p { margin: 0; }
+.audio-demo input, .audio-demo audio { width: 100%; min-width: 0; }
+.audio-demo button { padding: 10px; border-radius: 8px; cursor: pointer; }

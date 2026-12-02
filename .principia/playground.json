@@ -1,5 +1,5 @@
 {
-  "$schema": "./schemas/v0.22/playground.schema.json",
+  "$schema": "./schemas/v0.23/playground.schema.json",
   "title": "RGBKun Playground",
   "description": "Interactive examples for RGBKun.",
   "defaultPlugin": "rgbkun",
@@ -20,6 +20,12 @@
         {
           "id": "starter",
           "label": "Starter"
+        },
+        {
+          "id": "local-music",
+          "localAudio": true,
+          "autoRun": false,
+          "label": "Import local music"
         }
       ]
     }

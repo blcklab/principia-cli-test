@@ -1,5 +1,5 @@
 {
-  "$schema": "./.principia/schemas/v0.22/principia.schema.json",
+  "$schema": "./.principia/schemas/v0.23.3/principia.schema.json",
   "title": "Principia CLI Acceptance",
   "appearance": {
     "theme": "principia"
@@ -7,5 +7,25 @@
   "playground": {
     "manifest": ".principia/playground.json"
   },
-  "ref": "main"
+  "ref": "main",
+  "landing": {
+    "enabled": true,
+    "default": true,
+    "layout": "minimal",
+    "hero": {
+      "title": "Discover. Read. Experiment.",
+      "description": "Testing the published Principia generator.",
+      "install": "npm install @blcklab/rgbkun"
+    },
+    "actions": [
+      {
+        "label": "Documentation",
+        "target": "docs"
+      },
+      {
+        "label": "Try Playground",
+        "target": "playground"
+      }
+    ]
+  }
 }
